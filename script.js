@@ -4,10 +4,10 @@ document.body.appendChild(getSumBtn);
 
 const getSum = () => {
 //Add your code here
-  const prices = document.querySelectorAll(".price");
+  const price = document.querySelectorAll(".price");
   let totalSum = 0;
 
-  prices.forEach(price => {
+  price.forEach(price => {
     totalSum += Number(price.innerText);
   });
 
